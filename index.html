@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aram Luz | Analista de Dados: BI, Data Quality e Automação</title>
+    <meta name="description" content="Portfólio de Aram Luz, analista de dados em Timbó (SC). Qualidade de dados, BI, Python, SQL, Power BI e automação (RPA) em ambiente ERP. 15 projetos e 32 certificações.">
+    <meta name="author" content="Aram Bohmann Leite da Luz">
+    <meta name="theme-color" content="#f4f5f7">
+    <link rel="canonical" href="https://aram-bohmann.github.io/Site-Portfolio/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Aram Luz">
+    <meta property="og:title" content="Aram Luz | Analista de Dados: BI, Data Quality e Automação">
+    <meta property="og:description" content="Portfólio de Aram Luz, analista de dados em Timbó (SC). Qualidade de dados, BI, Python, SQL, Power BI e automação (RPA) em ambiente ERP. 15 projetos e 32 certificações.">
+    <meta property="og:url" content="https://aram-bohmann.github.io/Site-Portfolio/">
+    <meta property="og:image" content="https://aram-bohmann.github.io/Site-Portfolio/Imagens/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Aram Luz | Analista de Dados: BI, Data Quality e Automação">
+    <meta name="twitter:description" content="Portfólio de Aram Luz, analista de dados em Timbó (SC). Qualidade de dados, BI, Python, SQL, Power BI e automação (RPA) em ambiente ERP. 15 projetos e 32 certificações.">
+    <meta name="twitter:image" content="https://aram-bohmann.github.io/Site-Portfolio/Imagens/og-image.jpg">
+
+    <!-- Tema: claro por padrão; só usa escuro se o visitante escolheu antes -->
+    <script>
+        (function () {
+            var t = 'light';
+            try { if (localStorage.getItem('theme') === 'dark') t = 'dark'; } catch (e) {}
+            document.documentElement.setAttribute('data-theme', t);
+            document.documentElement.className += ' js';
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Aram Bohmann Leite da Luz",
+  "alternateName": "Aram Luz",
+  "jobTitle": "Analista de Dados",
+  "description": "Analista de dados com experiência em qualidade de dados, BI e automação em ambiente ERP no setor automotivo.",
+  "url": "https://aram-bohmann.github.io/Site-Portfolio/",
+  "image": "https://aram-bohmann.github.io/Site-Portfolio/Imagens/foto-aram.webp",
+  "email": "mailto:arambohmannleitedaluz@gmail.com",
+  "address": {"@type": "PostalAddress", "addressLocality": "Timbó", "addressRegion": "SC", "addressCountry": "BR"},
+  "worksFor": {"@type": "Organization", "name": "Krambeck Autopeças"},
+  "alumniOf": [
+    {"@type": "CollegeOrUniversity", "name": "UNINTER Centro Universitário Internacional"},
+    {"@type": "EducationalOrganization", "name": "CEDUP Timbó"}
+  ],
+  "knowsAbout": ["Análise de dados", "Qualidade de dados", "Business Intelligence", "Power BI", "Python", "SQL", "ETL", "RPA", "Machine Learning"],
+  "knowsLanguage": ["pt-BR", "en", "es"],
+  "sameAs": ["https://www.linkedin.com/in/aram-luz-1b0ab1321", "https://github.com/Aram-Bohmann"]
+}
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#inicio" class="logo" aria-label="Aram Luz, voltar ao início"><span class="logo-bracket">[</span>aram<span class="logo-dot">.</span><span class="luz">luz</span><span class="logo-bracket">]</span></a>
+
+            <nav class="nav-desktop" aria-label="Principal">
+                <a href="#sobre">sobre</a>
+                <a href="#experiencia">experiência</a>
+                <a href="#projetos">projetos</a>
+                <a href="#stack">stack</a>
+                <a href="#formacao">formação</a>
+                <a href="#certificados">certificações</a>
+                <a href="#contato" class="nav-cta">contato</a>
+            </nav>
+
+            <div class="header-controls">
+                <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Ativar tema escuro" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+                <button class="icon-btn hamburger" id="hamburger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMobile"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+        <nav class="nav-mobile" id="navMobile" aria-label="Principal (celular)">
+            <a href="#sobre">sobre</a>
+            <a href="#experiencia">experiência</a>
+            <a href="#projetos">projetos</a>
+            <a href="#stack">stack</a>
+            <a href="#formacao">formação</a>
+            <a href="#certificados">certificações</a>
+            <a href="#contato">contato</a>
+        </nav>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- HERO -->
+        <section class="hero" id="inicio" aria-label="Apresentação">
+            <canvas class="hero-canvas" id="gridCanvas" aria-hidden="true"></canvas>
+            <div class="container">
+                <div class="hero-content">
+                    <p class="hero-tag"><span class="dot-pulse" aria-hidden="true"></span>Disponível para presencial, híbrido e remoto</p>
+                    <h1 class="hero-name" aria-label="Aram Luz">
+                        <span class="name-line" aria-hidden="true">Aram</span>
+                        <span class="name-line" aria-hidden="true"><span class="luz">Luz</span></span>
+                    </h1>
+                    <p class="hero-role"><span class="sr-only">Analista de Dados</span><span id="typedText" aria-hidden="true">Analista de Dados</span><span class="cursor" aria-hidden="true">|</span></p>
+                    <p class="hero-desc">Transformo bases desorganizadas em informação confiável para decidir. Trabalho com qualidade de dados, BI e automação em ambiente ERP no setor automotivo, e traduzo análises técnicas para vendedores e gestores.</p>
+                    <div class="hero-actions">
+                        <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+                        <a href="Curriculo-Aram-Bohmann.pdf" class="btn btn-ghost" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6m0 0-2.5-2.5M12 17l2.5-2.5"/></svg>Baixar currículo (PDF)</a>
+                        <a href="https://www.linkedin.com/in/aram-luz-1b0ab1321" class="btn btn-text" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (abre em nova aba)</span></a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section class="section" id="sobre" aria-labelledby="t-sobre">
+            <div class="container">
+                <div class="sobre-grid">
+                    <div class="sobre-text reveal">
+                        <span class="eyebrow">// sobre</span>
+                        <h2 class="section-title" id="t-sobre" style="margin-bottom:24px">Dados confiáveis antes de qualquer gráfico</h2>
+                        <p>Tenho experiência prática em <strong>qualidade, tratamento e governança de dados</strong> em ambiente ERP no setor automotivo, atuando junto à área de Compras. Faço coleta, validação, padronização e higienização de bases cadastrais a partir de fontes estruturadas e não estruturadas, para que a informação usada nas decisões seja íntegra e confiável.</p>
+                        <p>Desenvolvo <strong>automações em Python e RPA</strong> para eliminar tarefas manuais: a automação do relatório de metas economizou 4 horas por semana, e a do cadastro de produtos dobrou o volume de cadastros do time. Também uso IA generativa no dia a dia para acelerar análises, código e documentação.</p>
+                        <p>Sou Técnico em Ciência de Dados pelo CEDUP Timbó e curso Tecnologia em Ciência de Dados na Uninter. Tenho facilidade para explicar análises técnicas a públicos diferentes, de vendedores a gestores, e trabalho bem em colaboração com as áreas de negócio. A prática de teatro de improviso ajuda nisso.</p>
+                        <div class="sobre-goal">
+                            <strong>O que procuro</strong>
+                            <p>Oportunidades em Análise, Ciência e Engenharia de Dados, e posições em Compras que valorizem análise de dados e automação.</p>
+                        </div>
+                        <div class="sobre-links">
+                            <a class="link-inline" href="https://github.com/Aram-Bohmann" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (abre em nova aba)</span></a>
+                            <a class="link-inline" href="https://www.linkedin.com/in/aram-luz-1b0ab1321" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (abre em nova aba)</span></a>
+                            <a class="link-inline" href="mailto:arambohmannleitedaluz@gmail.com">E-mail</a>
+                        </div>
+                    </div>
+
+                    <aside class="sobre-card reveal" aria-label="Resumo">
+                        <img class="sobre-photo" src="Imagens/foto-aram.webp" alt="Retrato de Aram Luz" width="560" height="692" decoding="async">
+                        <p class="sobre-name">Aram Bohmann Leite da Luz</p>
+                        <p class="sobre-role">Analista de Dados · Compras &amp; ERP</p>
+                        <div class="sobre-facts">
+                            <span class="chip">Data Quality</span>
+                            <span class="chip">Timbó, SC</span>
+                            <span class="chip">Uninter 2026–2028</span>
+                        </div>
+                        <div class="sobre-langs">
+                            <div><b>Português</b><span>nativo</span></div>
+                            <div><b>Inglês</b><span>intermediário</span></div>
+                            <div><b>Espanhol</b><span>básico</span></div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIÊNCIA -->
+        <section class="section band" id="experiencia" aria-labelledby="t-exp">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">// experiência</span>
+                    <h2 class="section-title" id="t-exp">Resultados no trabalho</h2>
+                    <p class="section-lead">O que entreguei no meu cargo atual, na Krambeck Autopeças.</p>
+                </div>
+
+                <div class="exp-grid">
+                    <article class="exp-card reveal">
+                        <span class="exp-badge">Emprego atual</span>
+                        <h3 class="exp-role">Auxiliar de Compras</h3>
+                        <p><span class="exp-company">Krambeck Autopeças</span></p>
+                        <p class="exp-meta">fev. 2026 até hoje · Timbó, SC · Presencial · Tempo integral</p>
+                        <ul class="exp-list">
+                            <li>Implementei <strong>RPA com Python (PyAutoGUI)</strong> nas etapas repetitivas do cadastro de produtos no ERP, <strong>dobrando o volume de cadastros</strong> do time.</li>
+                            <li>Automatizei em Python o relatório de acompanhamento de metas, eliminando <strong>4 horas semanais</strong> de trabalho manual (cerca de 200 horas por ano).</li>
+                            <li>Auditei e limpei a base cadastral do ERP, corrigindo as especificações técnicas de <strong>mais de 6.000 produtos</strong> e eliminando duplicidades, inconsistências e dados desatualizados (preços, fornecedores e especificações).</li>
+                            <li>Entreguei <strong>58 relatórios em Excel</strong> de acompanhamento de metas de faturamento, campanhas promocionais e desempenho das lojas, apoiando a decisão comercial.</li>
+                            <li>Cadastrei <strong>mais de 7.600 produtos</strong> no ERP e no catálogo eletrônico, compilando dados de várias fontes e formatos e padronizando nomenclatura, categorização e codificação.</li>
+                            <li>Atendi <strong>143 solicitações</strong> da equipe de vendas, corrigindo cadastros incoerentes e investigando itens embalados incorretamente.</li>
+                        </ul>
+                        <div class="exp-skills" aria-label="Competências aplicadas">
+                            <span>Data Quality</span><span>Data Cleaning</span><span>Master Data</span><span>ETL</span><span>SQL</span><span>Python</span><span>RPA</span><span>Excel Avançado</span><span>ERP</span><span>Relatórios e Dashboards</span><span>KPIs</span>
+                        </div>
+                    </article>
+
+                    <div class="results reveal" role="list" aria-label="Resultados em números">
+                        <div class="result" role="listitem"><span class="result-num"><span data-count="58">58</span></span><span class="result-label">relatórios entregues</span></div>
+                        <div class="result" role="listitem"><span class="result-num"><span data-count="7600">7.600</span>+</span><span class="result-label">produtos cadastrados</span></div>
+                        <div class="result" role="listitem"><span class="result-num"><span data-count="6000">6.000</span>+</span><span class="result-label">produtos com especificações corrigidas</span></div>
+                        <div class="result" role="listitem"><span class="result-num"><span data-count="143">143</span></span><span class="result-label">solicitações de vendas atendidas</span></div>
+                        <div class="result" role="listitem"><span class="result-num">2<small>×</small></span><span class="result-label">volume de cadastros do time com RPA</span></div>
+                        <div class="result" role="listitem"><span class="result-num">≈200<small> h/ano</small></span><span class="result-label">de trabalho manual eliminado</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJETOS -->
+        <section class="section" id="projetos" aria-labelledby="t-proj">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">// projetos</span>
+                    <h2 class="section-title" id="t-proj">15 projetos, do dado bruto ao dashboard</h2>
+                    <p class="section-lead">Cada projeto tem código aberto no GitHub. Filtre por área para ver só o que interessa.</p>
+                </div>
+
+                <div class="filters" role="group" aria-label="Filtrar projetos por área"><button type="button" class="filter" data-pf data-filter="todos" aria-pressed="true">Todos<span class="n">15</span></button><button type="button" class="filter" data-pf data-filter="bi" aria-pressed="false">Dados & BI<span class="n">5</span></button><button type="button" class="filter" data-pf data-filter="python" aria-pressed="false">Python<span class="n">7</span></button><button type="button" class="filter" data-pf data-filter="r" aria-pressed="false">R<span class="n">2</span></button><button type="button" class="filter" data-pf data-filter="ia" aria-pressed="false">IA & ML<span class="n">5</span></button><button type="button" class="filter" data-pf data-filter="sql" aria-pressed="false">SQL & Modelagem<span class="n">5</span></button><button type="button" class="filter" data-pf data-filter="app" aria-pressed="false">Apps & Jogos<span class="n">4</span></button></div>
+                <p class="list-status" id="projStatus" role="status" aria-live="polite"></p>
+
+                <div class="proj-grid" id="projGrid">
+                <article class="proj-card" data-cat="bi">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/Dashboard-Vendas-PetShop" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/petshop.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-bi">Dados & BI</span></div>
+                        <h3 class="proj-title">Dashboard Pet Shop: governança de dados e Power BI</h3>
+                        <p class="proj-desc">Pipeline completo sobre uma base fictícia de 250.059 registros e 16 variáveis: ingestão, tratamento de qualidade, enriquecimento com DAX e dashboard interativo.</p>
+                        <ul class="proj-points"><li>Corrigi datas inválidas, valores negativos, ausentes e outliers com regras de negócio inferidas dos próprios dados.</li><li>10 medidas DAX, tabela calendário e mapa coroplético por estado.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>Power BI, DAX, Power Query, ETL, Star Schema</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/Dashboard-Vendas-PetShop" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="python bi">
+                    <a class="proj-media" href="https://dashboard-salaries-python-2025-aram.streamlit.app" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/salarios.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        <span class="badge-live">No ar</span>
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-python">Python</span><span class="tag tag-bi">Dados & BI</span></div>
+                        <h3 class="proj-title">Dashboard de salários em Ciência de Dados</h3>
+                        <p class="proj-desc">App interativo para explorar salários da área por ano, senioridade, tipo de contrato e porte da empresa, com KPIs, gráficos e mapa mundial.</p>
+                        <ul class="proj-points"><li>Filtros dinâmicos, KPIs automáticos e download dos dados filtrados em CSV.</li><li>Publicado no Streamlit Cloud (projeto da Imersão Dados com Python, Alura).</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>Python, Streamlit, Pandas, Plotly</p>
+                        <div class="proj-links"><a class="plink primary" href="https://dashboard-salaries-python-2025-aram.streamlit.app" target="_blank" rel="noopener noreferrer">Abrir app<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a><a class="plink" href="https://github.com/Aram-Bohmann/Dashboard-Salaries-Python" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="python ia sql">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/autopecas-sql-chat" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/sql-chat.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-python">Python</span><span class="tag tag-ia">IA & ML</span><span class="tag tag-sql">SQL & Modelagem</span></div>
+                        <h3 class="proj-title">AutoPeças SQL Chat: consulte o estoque conversando</h3>
+                        <p class="proj-desc">Chat que transforma perguntas em português em consultas SQL, executa no banco e responde em português. Roda 100% local, sem enviar dados para APIs externas.</p>
+                        <ul class="proj-points"><li>Agente SQL do LangChain com Llama 3.2 rodando via Ollama.</li><li>Mostra o SQL gerado para o usuário conferir.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>Python, LangChain, Ollama, Llama 3.2, MySQL, Streamlit</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/autopecas-sql-chat" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="python sql">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/Sistema-de-busca-inteligente-para-estoque-de-autopecas" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/busca-autopecas.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-python">Python</span><span class="tag tag-sql">SQL & Modelagem</span></div>
+                        <h3 class="proj-title">Busca inteligente para estoque de autopeças</h3>
+                        <p class="proj-desc">Motor de busca que entende siglas, abreviações e erros de digitação (&quot;amort vw gol 98/04&quot; encontra o amortecedor certo) e prioriza o que está em estoque.</p>
+                        <ul class="proj-points"><li>Fuzzy search e mais de 40 mapeamentos de sinônimos automotivos.</li><li>Ranking combina relevância do texto com quantidade em estoque.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>Python, Elasticsearch, Docker, SQLite, Streamlit</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/Sistema-de-busca-inteligente-para-estoque-de-autopecas" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="python bi sql">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/Sistema-de-Inventario-de-Autope-as" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/inventario.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-python">Python</span><span class="tag tag-bi">Dados & BI</span><span class="tag tag-sql">SQL & Modelagem</span></div>
+                        <h3 class="proj-title">Sistema de inventário de autopeças (ASIPS)</h3>
+                        <p class="proj-desc">ERP leve com CRUD completo, histórico de movimentações e análises de estoque: giro, perdas, valoração e Curva ABC (Pareto).</p>
+                        <ul class="proj-points"><li>Cada ajuste de estoque gera um registro automático de movimentação.</li><li>Dashboard com KPIs e alertas de estoque crítico e de excesso.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>Python, Streamlit, SQLite, Pandas, Matplotlib</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/Sistema-de-Inventario-de-Autope-as" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="r ia">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/Prevendo-a-ocorrencia-de-diabetes-Linguagem-R" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/diabetes-r.webp" alt="" width="960" height="599" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-r">R</span><span class="tag tag-ia">IA & ML</span></div>
+                        <h3 class="proj-title">Modelo preditivo de diabetes em R</h3>
+                        <p class="proj-desc">Classificador de risco de diabetes tipo 2 a partir de 8 variáveis clínicas (768 pacientes), comparando 5 algoritmos de machine learning.</p>
+                        <ul class="proj-points"><li>SVM Radial atingiu 76% de acurácia, acima da meta de 75%.</li><li>EDA, tratamento de outliers, tuning de hiperparâmetros e matriz de confusão.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>R, caret, e1071, kernlab, dplyr</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/Prevendo-a-ocorrencia-de-diabetes-Linguagem-R" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="python ia">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/Modelo-Preditivo-de-Precos-de-Livros-e-Visualizacoes" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/modelo-livros.webp" alt="" width="960" height="599" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-python">Python</span><span class="tag tag-ia">IA & ML</span></div>
+                        <h3 class="proj-title">Modelo preditivo de preços de livros</h3>
+                        <p class="proj-desc">Regressão linear que estima o preço de um livro a partir da nota, do número de páginas e do volume de avaliações, com análise exploratória e dashboard.</p>
+                        <ul class="proj-points"><li>Base do Goodreads com cerca de 50 mil livros.</li><li>Prova de conceito de IA para o TCC LêBits.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>Python, Scikit-learn, Streamlit, Matplotlib</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/Modelo-Preditivo-de-Precos-de-Livros-e-Visualizacoes" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="python ia">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/ChatBot-Offline-Gwen" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/chatbot-offline.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-python">Python</span><span class="tag tag-ia">IA & ML</span></div>
+                        <h3 class="proj-title">ChatBot offline com Qwen2</h3>
+                        <p class="proj-desc">Assistente conversacional que roda inteiramente na máquina, sem internet nem APIs pagas, para quem precisa de privacidade total.</p>
+                        <ul class="proj-points"><li>Histórico da conversa mantido durante a sessão.</li><li>Integração com o Ollama pelo cliente Python.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>Python, Ollama, Qwen2, Streamlit</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/ChatBot-Offline-Gwen" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="r bi">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/Analisando-dados-ViagensServico-Linguagem-R" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/viagens-r.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-r">R</span><span class="tag tag-bi">Dados & BI</span></div>
+                        <h3 class="proj-title">Análise de viagens a serviço do setor público</h3>
+                        <p class="proj-desc">Análise exploratória de dados abertos do Portal da Transparência (2019): gastos por órgão, por destino e quantidade de viagens por mês.</p>
+                        <ul class="proj-points"><li>Limpeza, tratamento de outliers e gráficos com ggplot2.</li><li>Prática do curso Análise de Dados em Linguagem R (Enap).</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>R, dplyr, ggplot2</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/Analisando-dados-ViagensServico-Linguagem-R" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="python bi">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/Grafico-de-Corrida-PIB-Per-Capita" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/pib-per-capita.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-python">Python</span><span class="tag tag-bi">Dados & BI</span></div>
+                        <h3 class="proj-title">Gráfico de corrida: PIB per capita</h3>
+                        <p class="proj-desc">Animação em &quot;bar chart race&quot; com os 10 países de maior PIB per capita entre 2010 e 2060, exportada em GIF.</p>
+                        <ul class="proj-points"><li>Interpolação de dados entre anos para uma animação suave.</li><li>Nomes dos países traduzidos para o português.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>Python, Pandas, Matplotlib, Pillow</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/Grafico-de-Corrida-PIB-Per-Capita" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="sql app ia">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/TCC-Aplicacao-Movel-de-Literatura-Digital" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/tcc-lebits.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-sql">SQL & Modelagem</span><span class="tag tag-app">Apps & Jogos</span><span class="tag tag-ia">IA & ML</span></div>
+                        <h3 class="proj-title">TCC LêBits: documentação e banco de dados</h3>
+                        <p class="proj-desc">Trabalho de conclusão do curso técnico, feito em equipe: uma startup de leitura digital gamificada, com pesquisa de mercado, modelagem relacional e prova de conceito de ML.</p>
+                        <ul class="proj-points"><li>Banco em SQL Server com 11 tabelas, views, procedures e functions.</li><li>Pesquisa de aplicabilidade com 61 respondentes e documentação de 62 páginas.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>SQL Server, Modelagem de dados, Python, Scikit-learn</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/TCC-Aplicacao-Movel-de-Literatura-Digital" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="app">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/App-de-Literatura" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/app-lebits.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-app">Apps & Jogos</span></div>
+                        <h3 class="proj-title">LêBits: app móvel de literatura digital</h3>
+                        <p class="proj-desc">Aplicativo híbrido de leitura com personalização total, gamificação (XP, missões e conquistas), dicionário e debates por livro.</p>
+                        <ul class="proj-points"><li>Teste de usabilidade focado na personalização: 92% de taxa de sucesso.</li><li>Mais de 18 telas e 5 plugins Cordova.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>Apache Cordova, Framework7, HTML, CSS, JavaScript</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/App-de-Literatura" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="sql">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/Praticando-Diagramas-EER" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/diagramas-eer.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-sql">SQL & Modelagem</span></div>
+                        <h3 class="proj-title">Praticando diagramas EER</h3>
+                        <p class="proj-desc">Cinco diagramas de modelagem relacional de domínios diferentes: projetos, varejo, hospital, distribuidora e clínica veterinária.</p>
+                        <ul class="proj-points"><li>Normalização até a 3FN, relacionamentos 1:N e N:M e tabelas associativas.</li><li>Feitos no MySQL Workbench e no Oracle Data Modeler.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>MySQL, Oracle Data Modeler, Modelagem EER</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/Praticando-Diagramas-EER" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="app">
+                    <a class="proj-media" href="https://gx.games/flappy-bird-recriacao" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/flappy-bird.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-app">Apps & Jogos</span></div>
+                        <h3 class="proj-title">Flappy Bird: recriação em GameMaker</h3>
+                        <p class="proj-desc">Recriação do clássico com física própria, canos gerados proceduralmente, pontuação e dificuldade progressiva.</p>
+                        <ul class="proj-points"><li>Cerca de 500 linhas de GML, 8 sprites e 3 efeitos sonoros.</li><li>Colisão por pixel e jogável no navegador.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>GameMaker Studio 2, GML</p>
+                        <div class="proj-links"><a class="plink primary" href="https://gx.games/flappy-bird-recriacao" target="_blank" rel="noopener noreferrer">Jogar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a><a class="plink" href="https://github.com/Aram-Bohmann/Flappy-Bird" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                <article class="proj-card" data-cat="app">
+                    <a class="proj-media" href="https://github.com/Aram-Bohmann/Site-Portfolio" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="Imagens/projetos/portfolio.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                        
+                    </a>
+                    <div class="proj-body">
+                        <div class="tags"><span class="tag tag-app">Apps & Jogos</span></div>
+                        <h3 class="proj-title">Este portfólio</h3>
+                        <p class="proj-desc">Site responsivo em HTML, CSS e JavaScript puros, com tema claro e escuro, filtros e atenção a acessibilidade, SEO e desempenho.</p>
+                        <ul class="proj-points"><li>Sem frameworks nem dependências no navegador.</li><li>Publicado no GitHub Pages.</li></ul>
+                        <p class="proj-stack"><span class="sr-only">Tecnologias: </span>HTML, CSS, JavaScript, GitHub Pages</p>
+                        <div class="proj-links"><a class="plink" href="https://github.com/Aram-Bohmann/Site-Portfolio" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> (abre em nova aba)</span></a></div>
+                    </div>
+                </article>
+                </div>
+                <button type="button" class="btn-more" id="projMore" aria-expanded="false"><span>Ver mais projetos</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            </div>
+        </section>
+
+        <!-- STACK -->
+        <section class="section band" id="stack" aria-labelledby="t-stack">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">// stack</span>
+                    <h2 class="section-title" id="t-stack">Ferramentas que uso</h2>
+                    <p class="section-lead">Separei o que uso no trabalho e nos projetos do que conheço pela formação e pelos cursos.</p>
+                </div>
+                <div class="stack-grid reveal"><div class="stack-group"><h3>Análise e linguagens</h3><ul class="stack-items"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Scikit-learn</li><li>Streamlit</li><li>SQL</li><li>R</li></ul></div><div class="stack-group"><h3>BI e visualização</h3><ul class="stack-items"><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Star Schema</li><li>Excel Avançado</li><li>Tabelas Dinâmicas</li><li>XLOOKUP</li><li>Macros VBA</li><li>Plotly</li></ul></div><div class="stack-group"><h3>Bancos de dados e busca</h3><ul class="stack-items"><li>SQL em ERP</li><li>MySQL</li><li>SQL Server</li><li>SQLite</li><li>Elasticsearch</li></ul></div><div class="stack-group"><h3>Dados e pipelines</h3><ul class="stack-items"><li>ETL</li><li>Modelagem de Dados</li><li>Data Quality</li><li>Data Cleaning</li><li>Master Data</li></ul></div><div class="stack-group"><h3>Automação</h3><ul class="stack-items"><li>RPA com Python</li><li>PyAutoGUI</li><li>Pywinauto</li></ul></div><div class="stack-group"><h3>IA aplicada</h3><ul class="stack-items"><li>LangChain</li><li>Ollama (LLM local)</li><li>caret (R)</li><li>IA generativa no dia a dia</li></ul></div><div class="stack-group"><h3>Web, apps e jogos</h3><ul class="stack-items"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Apache Cordova</li><li>Framework7</li><li>GameMaker (GML)</li><li>Figma</li></ul></div><div class="stack-group"><h3>Sistemas e versionamento</h3><ul class="stack-items"><li>ERP</li><li>Git</li><li>GitHub</li><li>Docker</li><li>Poetry</li></ul></div></div>
+                <div class="stack-study reveal">
+                    <h3>Conhecimento acadêmico</h3>
+                    <p>Estudei na formação e em cursos, mas ainda não usei em produção.</p>
+                    <ul class="stack-items"><li>Tableau</li><li>MLflow</li><li>Hugging Face</li><li>OpenAI API</li><li>PostgreSQL</li><li>Oracle PL/SQL</li><li>MongoDB</li><li>Pentaho</li><li>SSIS</li><li>ELT</li><li>Selenium</li><li>Spark</li><li>Hadoop</li><li>AWS</li><li>Azure</li><li>GCP</li></ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMAÇÃO -->
+        <section class="section" id="formacao" aria-labelledby="t-form">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">// formação</span>
+                    <h2 class="section-title" id="t-form">Formação acadêmica</h2>
+                </div>
+                <div class="form-grid reveal">
+                    <article class="form-card">
+                        <div class="form-top"><img class="form-logo" src="Imagens/Uninter.png" alt="Logo da Uninter" width="225" height="225" loading="lazy" decoding="async"><span class="form-year">fev. 2026 – jul. 2028 (previsto)</span></div>
+                        <h3>Tecnologia em Ciência de Dados</h3>
+                        <p class="form-inst">UNINTER Centro Universitário Internacional</p>
+                        <p class="form-desc">Graduação tecnológica com formação interdisciplinar em estatística, programação, inteligência artificial e gestão orientada por dados. Curso reconhecido pelo MEC com nota máxima (conceito 5).</p>
+                        <div class="form-units"><span>Análise Exploratória</span><span>Machine Learning</span><span>Deep Learning</span><span>IA Aplicada</span><span>Computação em Nuvem</span><span>Big Data</span><span>Probabilidade e Estatística</span><span>Segurança da Informação</span></div>
+                        <span class="status current">Em andamento</span>
+                    </article>
+                    <article class="form-card">
+                        <div class="form-top"><img class="form-logo" src="Imagens/Cedup-Timbó.jpg" alt="Logo do CEDUP Timbó" width="525" height="520" loading="lazy" decoding="async"><span class="form-year">fev. 2023 – dez. 2025</span></div>
+                        <h3>Técnico em Ciência de Dados</h3>
+                        <p class="form-inst">CEDUP Timbó</p>
+                        <p class="form-desc">Curso técnico integrado ao Ensino Médio, em três eixos: Gestão de Dados, Análise de Dados e Big Data. Inclui projetos de resolução de problemas reais e o TCC.</p>
+                        <div class="form-units"><span>Armazenamento e transformação de dados</span><span>Qualidade de dados</span><span>Visualização de dados</span><span>Ecossistema Big Data</span><span>Ingestão de dados</span><span>Métodos estatísticos</span><span>Storytelling com dados</span></div>
+                        <span class="status done">Concluído</span>
+                    </article>
+                </div>
+                <div class="extras reveal">
+                    <div class="extra"><h3>Reconhecimento</h3><p>Menção Honrosa na 19ª Olimpíada Brasileira de Matemática das Escolas Públicas (OBMEP), do IMPA, em 2024.</p></div>
+                    <div class="extra"><h3>Comunicação</h3><p>Prática de teatro de improviso, que reforça a tradução de análises técnicas para vendedores e gestores.</p></div>
+                    <div class="extra"><h3>Governança</h3><p>Certificado em LGPD pelo SEST SENAT, relevante para quem trabalha com bases cadastrais.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICAÇÕES -->
+        <section class="section band" id="certificados" aria-labelledby="t-cert">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">// certificações</span>
+                    <h2 class="section-title" id="t-cert">32 certificações e conquistas</h2>
+                    <p class="section-lead">De 12 instituições, incluindo IBM, Cisco, FIAP, Enap, IFRS e IFTM. A lista completa, com códigos de credencial, está no meu LinkedIn.</p>
+                </div>
+                <div class="filters" role="group" aria-label="Filtrar certificações por área"><button type="button" class="filter" data-cf data-filter="todos" aria-pressed="true">Todos<span class="n">32</span></button><button type="button" class="filter" data-cf data-filter="dados" aria-pressed="false">Dados & BI<span class="n">13</span></button><button type="button" class="filter" data-cf data-filter="ia" aria-pressed="false">IA & ML<span class="n">7</span></button><button type="button" class="filter" data-cf data-filter="dev" aria-pressed="false">Dev & Bancos de Dados<span class="n">5</span></button><button type="button" class="filter" data-cf data-filter="gov" aria-pressed="false">Automação & Governança<span class="n">4</span></button><button type="button" class="filter" data-cf data-filter="design" aria-pressed="false">Design<span class="n">2</span></button><button type="button" class="filter" data-cf data-filter="conq" aria-pressed="false">Conquistas<span class="n">1</span></button></div>
+                <p class="list-status" id="certStatus" role="status" aria-live="polite"></p>
+                <div class="cert-grid" id="certGrid">
+                <article class="cert-card" data-ccat="gov">
+                    <span class="tag tag-sql" style="align-self:flex-start">Automação & Governança</span>
+                    <h3>Gestão de informações e novas tecnologias</h3>
+                    <div class="cert-bot"><span class="cert-inst">SEST SENAT</span><span class="cert-date">nov. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="gov">
+                    <span class="tag tag-sql" style="align-self:flex-start">Automação & Governança</span>
+                    <h3>Lei Geral de Proteção de Dados (LGPD)</h3>
+                    <div class="cert-bot"><span class="cert-inst">SEST SENAT</span><span class="cert-date">nov. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Estatística</h3>
+                    <div class="cert-bot"><span class="cert-inst">Enap</span><span class="cert-date">jun. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="gov">
+                    <span class="tag tag-sql" style="align-self:flex-start">Automação & Governança</span>
+                    <h3>Automação de Processos através da RPA para Transformação Digital</h3>
+                    <div class="cert-bot"><span class="cert-inst">Enap</span><span class="cert-date">abr. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="ia">
+                    <span class="tag tag-ia" style="align-self:flex-start">IA & ML</span>
+                    <h3>Chatbots</h3>
+                    <div class="cert-bot"><span class="cert-inst">FIAP</span><span class="cert-date">abr. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="design">
+                    <span class="tag tag-r" style="align-self:flex-start">Design</span>
+                    <h3>Design Gráfico</h3>
+                    <div class="cert-bot"><span class="cert-inst">FIAP</span><span class="cert-date">mar. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Big Data &amp; Analytics</h3>
+                    <div class="cert-bot"><span class="cert-inst">FIAP</span><span class="cert-date">mar. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Fundamentos de Engenharia de Dados</h3>
+                    <div class="cert-bot"><span class="cert-inst">Data Science Academy</span><span class="cert-date">mar. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Excel Avançado</h3>
+                    <div class="cert-bot"><span class="cert-inst">Enap</span><span class="cert-date">fev. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Fundamentos da análise de dados</h3>
+                    <div class="cert-bot"><span class="cert-inst">Cisco Networking Academy</span><span class="cert-date">jan. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="ia">
+                    <span class="tag tag-ia" style="align-self:flex-start">IA & ML</span>
+                    <h3>Inteligência Artificial II: aprofundando o estudo das redes neurais artificiais</h3>
+                    <div class="cert-bot"><span class="cert-inst">IFTM</span><span class="cert-date">jan. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="ia">
+                    <span class="tag tag-ia" style="align-self:flex-start">IA & ML</span>
+                    <h3>Inteligência Artificial I: conhecendo as redes neurais artificiais</h3>
+                    <div class="cert-bot"><span class="cert-inst">IFTM</span><span class="cert-date">jan. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="ia">
+                    <span class="tag tag-ia" style="align-self:flex-start">IA & ML</span>
+                    <h3>Inteligência Artificial e Computacional</h3>
+                    <div class="cert-bot"><span class="cert-inst">FIAP</span><span class="cert-date">jan. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="ia">
+                    <span class="tag tag-ia" style="align-self:flex-start">IA & ML</span>
+                    <h3>Inteligência Artificial Responsável</h3>
+                    <div class="cert-bot"><span class="cert-inst">FIAP</span><span class="cert-date">jan. 2026</span></div>
+                </article>
+                <article class="cert-card" data-ccat="ia">
+                    <span class="tag tag-ia" style="align-self:flex-start">IA & ML</span>
+                    <h3>Fundamentos de Data Science e Inteligência Artificial</h3>
+                    <div class="cert-bot"><span class="cert-inst">Data Science Academy</span><span class="cert-date">dez. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="design">
+                    <span class="tag tag-r" style="align-self:flex-start">Design</span>
+                    <h3>Figma for Dev</h3>
+                    <div class="cert-bot"><span class="cert-inst">Rocketseat</span><span class="cert-date">dez. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Business Intelligence (BI)</h3>
+                    <div class="cert-bot"><span class="cert-inst">FIAP</span><span class="cert-date">dez. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Microsoft Power BI para Business Intelligence e Data Science</h3>
+                    <div class="cert-bot"><span class="cert-inst">Data Science Academy</span><span class="cert-date">dez. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Data Visualization with Python</h3>
+                    <div class="cert-bot"><span class="cert-inst">IBM</span><span class="cert-date">dez. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Data Analysis with Python</h3>
+                    <div class="cert-bot"><span class="cert-inst">IBM</span><span class="cert-date">dez. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Python for Data Science</h3>
+                    <div class="cert-bot"><span class="cert-inst">IBM</span><span class="cert-date">dez. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="ia">
+                    <span class="tag tag-ia" style="align-self:flex-start">IA & ML</span>
+                    <h3>Soluções Preditivas Baseadas em Dados com o Uso do R e do Python</h3>
+                    <div class="cert-bot"><span class="cert-inst">Enap</span><span class="cert-date">out. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dev">
+                    <span class="tag tag-python" style="align-self:flex-start">Dev & Bancos de Dados</span>
+                    <h3>Administrador de Banco de Dados</h3>
+                    <div class="cert-bot"><span class="cert-inst">IFRS</span><span class="cert-date">out. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dev">
+                    <span class="tag tag-python" style="align-self:flex-start">Dev & Bancos de Dados</span>
+                    <h3>Programador Web</h3>
+                    <div class="cert-bot"><span class="cert-inst">IFRS</span><span class="cert-date">set. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dev">
+                    <span class="tag tag-python" style="align-self:flex-start">Dev & Bancos de Dados</span>
+                    <h3>Banco de Dados: Oracle PL/SQL</h3>
+                    <div class="cert-bot"><span class="cert-inst">IFRS</span><span class="cert-date">set. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dev">
+                    <span class="tag tag-python" style="align-self:flex-start">Dev & Bancos de Dados</span>
+                    <h3>Estrutura de Dados</h3>
+                    <div class="cert-bot"><span class="cert-inst">IFRS</span><span class="cert-date">set. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Análise de Dados em Linguagem R</h3>
+                    <div class="cert-bot"><span class="cert-inst">Enap</span><span class="cert-date">ago. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Visualização de Dados Aplicada à Transformação Digital</h3>
+                    <div class="cert-bot"><span class="cert-inst">Enap</span><span class="cert-date">ago. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dados">
+                    <span class="tag tag-bi" style="align-self:flex-start">Dados & BI</span>
+                    <h3>Imersão Dados com Python</h3>
+                    <div class="cert-bot"><span class="cert-inst">Alura</span><span class="cert-date">ago. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="dev">
+                    <span class="tag tag-python" style="align-self:flex-start">Dev & Bancos de Dados</span>
+                    <h3>Imersão Dev Back-End</h3>
+                    <div class="cert-bot"><span class="cert-inst">Alura</span><span class="cert-date">ago. 2025</span></div>
+                </article>
+                <article class="cert-card" data-ccat="gov">
+                    <span class="tag tag-sql" style="align-self:flex-start">Automação & Governança</span>
+                    <h3>Desvendando a Indústria 4.0</h3>
+                    <div class="cert-bot"><span class="cert-inst">SENAI/SC</span><span class="cert-date">mai. 2020</span></div>
+                </article>
+                <article class="cert-card" data-ccat="conq">
+                    <span class="tag tag-app" style="align-self:flex-start">Conquistas</span>
+                    <h3>Menção Honrosa na 19ª OBMEP</h3>
+                    <div class="cert-bot"><span class="cert-inst">IMPA</span><span class="cert-date">dez. 2024</span></div>
+                </article>
+                </div>
+                <button type="button" class="btn-more" id="certMore" aria-expanded="false"><span>Ver mais certificações</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            </div>
+        </section>
+    </main>
+
+    <!-- CONTATO -->
+    <footer class="footer" id="contato">
+        <div class="container">
+            <div class="footer-inner">
+                <div>
+                    <span class="eyebrow">// contato</span>
+                    <h2>Vamos conversar</h2>
+                    <p class="footer-sub">Busco oportunidades em análise, ciência ou engenharia de dados, e em Compras com foco em dados e automação. Fale comigo por e-mail ou LinkedIn.</p>
+                    <a href="Curriculo-Aram-Bohmann.pdf" class="btn btn-primary" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6m0 0-2.5-2.5M12 17l2.5-2.5"/></svg>Baixar currículo (PDF)</a>
+                </div>
+                <div class="footer-links">
+                    <div class="f-card">
+                        <span class="f-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+                        <div class="f-text"><p class="f-label">E-mail</p><a class="f-val" href="mailto:arambohmannleitedaluz@gmail.com">arambohmannleitedaluz@gmail.com</a></div>
+                        <button type="button" class="f-copy" data-copy="arambohmannleitedaluz@gmail.com" aria-label="Copiar e-mail">Copiar</button>
+                    </div>
+                    <a class="f-card" href="https://www.linkedin.com/in/aram-luz-1b0ab1321" target="_blank" rel="noopener noreferrer">
+                        <span class="f-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05a3.75 3.75 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></span>
+                        <div class="f-text"><p class="f-label">LinkedIn</p><p class="f-val">aram-luz-1b0ab1321</p></div>
+                        <span class="sr-only">(abre em nova aba)</span>
+                    </a>
+                    <a class="f-card" href="https://github.com/Aram-Bohmann" target="_blank" rel="noopener noreferrer">
+                        <span class="f-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></span>
+                        <div class="f-text"><p class="f-label">GitHub</p><p class="f-val">Aram-Bohmann</p></div>
+                        <span class="sr-only">(abre em nova aba)</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bar">
+                <span>© 2026 Aram Bohmann Leite da Luz</span>
+                <nav aria-label="Rodapé">
+                    <a href="https://github.com/Aram-Bohmann/Site-Portfolio" target="_blank" rel="noopener noreferrer">Código-fonte do site</a>
+                    <a href="#inicio">Voltar ao topo</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="index.js" defer></script>
+</body>
+</html>
